@@ -3,24 +3,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To-Do List</title>
+    <meta name="theme-color" content="#f6f7fb">
+    <meta name="description" content="A simple, focused space to organize your day.">
+    <title>Daylist — To-Do List</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <div class="todo-app">
-            <h2>To-Do List <img src="https://png.pngtree.com/png-vector/20241015/ourmid/pngtree-to-do-list-chart-on-transparent-background-png-image_14092485.png" alt=""></h2>
-            <div class="row">
-                <input type="text" id="input-box" placeholder="Add your text">
-                <button onclick="addTask()">Add</button>
+    <main class="page-shell">
+        <section class="todo-app" aria-labelledby="page-title">
+            <header class="app-header">
+                <div class="brand">
+                    <span class="brand-mark" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M7 5.5h10M7 12h10M7 18.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M3.5 5.5h.01M3.5 12h.01M3.5 18.5h.01" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </span>
+                    <span>daylist</span>
+                </div>
+                <span class="header-label">YOUR PERSONAL SPACE</span>
+            </header>
+
+            <div class="intro">
+                <p class="eyebrow">A LITTLE PROGRESS EVERY DAY</p>
+                <h1 id="page-title">Make today<br><span>count.</span></h1>
+                <p class="intro-copy">One thing at a time. Add what matters and enjoy the satisfaction of getting it done.</p>
             </div>
-            <ul id="list-container">
-                <!-- <li class="checked">Task1</li>
-                <li>Task2</li>
-                <li>Task3</li> -->
-            </ul>
-        </div>
-    </div>
+
+            <div class="task-panel">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-kicker">YOUR LIST</p>
+                        <h2>Things to do</h2>
+                    </div>
+                    <span class="list-icon" aria-hidden="true">✳</span>
+                </div>
+
+                <div class="row">
+                    <span class="input-icon" aria-hidden="true">＋</span>
+                    <input type="text" id="input-box" placeholder="What needs to get done?" aria-label="New task">
+                    <button type="button" onclick="addTask()">Add task <span aria-hidden="true">↗</span></button>
+                </div>
+
+                <ul id="list-container" aria-label="Task list"></ul>
+
+                <footer class="list-footer">
+                    <span class="footer-dot"></span>
+                    <span>Small steps lead to big things.</span>
+                </footer>
+            </div>
+
+            <p class="bottom-note">MADE FOR YOUR EVERYDAY MOMENTUM</p>
+        </section>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>
